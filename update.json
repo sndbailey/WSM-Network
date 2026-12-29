@@ -1,0 +1,9 @@
+{
+    "Edition":  "WSM.Network",
+    "Version":  "5.2",
+    "Build":  "1.4",
+    "Tag":  "v5.2-build-1.4",
+    "Installer":  "https://github.com/sndbailey/WSM-Network/releases/download/v5.2-build-1.4/WSM-Network-Setup-5.2-Build-1.4.exe",
+    "Sha256":  "3641D066772EF58B632CB6F6B3F548753441F4444563210E33B770E439E98522",
+    "Notes":  "Dedicated WSM-Network GitHub updates for Host and Client; includes prior setup, sizing, scrolling, Help and migration improvements."
+}
