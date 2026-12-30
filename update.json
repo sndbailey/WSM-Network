@@ -1,9 +1,9 @@
 {
     "Edition":  "WSM.Network",
     "Version":  "5.2",
-    "Build":  "1.5",
-    "Tag":  "v5.2-build-1.5",
-    "Installer":  "https://github.com/sndbailey/WSM-Network/releases/download/v5.2-build-1.5/WSM-Network-Setup-5.2-Build-1.5.exe",
-    "Sha256":  "548894DE66C00E50134858A3980BC6C2E9C7756B9AF3A4E41DC52ACDAAC4C2D7",
-    "Notes":  "Host-first updates: Client upgrades are deferred until the authenticated Host runs the exact published release; availability is checked again immediately before installation."
+    "Build":  "1.6",
+    "Tag":  "v5.2-build-1.6",
+    "Installer":  "https://github.com/sndbailey/WSM-Network/releases/download/v5.2-build-1.6/WSM-Network-Setup-5.2-Build-1.6.exe",
+    "Sha256":  "192B47BC349AE6BEB29027AAD15A80886409DF954629E6DDC43A8E8C54B4613B",
+    "Notes":  "Faster responsive startup with loading progress, on-demand company and library pages, and new USB creation and synchronization controls on Portable Units. Retains Host-first updates."
 }
