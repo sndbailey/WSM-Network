@@ -1,9 +1,9 @@
 {
     "Edition":  "WSM.Network",
     "Version":  "5.2",
-    "Build":  "1.6",
-    "Tag":  "v5.2-build-1.6",
-    "Installer":  "https://github.com/sndbailey/WSM-Network/releases/download/v5.2-build-1.6/WSM-Network-Setup-5.2-Build-1.6.exe",
-    "Sha256":  "192B47BC349AE6BEB29027AAD15A80886409DF954629E6DDC43A8E8C54B4613B",
-    "Notes":  "Faster responsive startup with loading progress, on-demand company and library pages, and new USB creation and synchronization controls on Portable Units. Retains Host-first updates."
+    "Build":  "1.9",
+    "Tag":  "v5.2-build-1.9",
+    "Installer":  "https://github.com/sndbailey/WSM-Network/releases/download/v5.2-build-1.9/WSM-Network-Setup-5.2-Build-1.9.exe",
+    "Sha256":  "CE5F3F1BC94FE9C8F736ECD0896319DB043D29D216EE19B2F4C971C10C549FCE",
+    "Notes":  "Completion window now displays each selected application retry outcome, with success, repeat failure, and failure details; results persist across reboots and are included in the report. Automatic Host/Client GitHub checks retry if startup is busy or the connection is temporarily unavailable; Clients are notified but cannot install until the matching Host release is ready. Both installed Host and Client automatically detect outdated USB portables and offer verified synchronization against the shared library; USB portables do not check GitHub. Retains selected retry, all completion actions, and prior fixes. Synchronize portables after active deployments finish."
 }
